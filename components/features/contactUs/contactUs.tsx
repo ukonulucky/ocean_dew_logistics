@@ -16,7 +16,7 @@ const data: ContactProps[] = [
   },
   {
     icon: <Copy />,
-    details: "77665543",
+    details: "7434104",
     type: "RC Number",
   },
   {
