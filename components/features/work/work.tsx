@@ -14,7 +14,7 @@ const data: WorkProps[] = [
   {
     id: 1,
     image: "/Images/work-1.jpg",
-    title: "70% Advance Payment",
+    title: "Payment After Delivery",
     details: "Operations commence upon receipt of 70% advance payment",
   },
   {
